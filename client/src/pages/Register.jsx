@@ -1,9 +1,9 @@
-import React from "react"
+// import React from "react"
 import { Link } from "react-router"
 import { FaLightbulb } from "react-icons/fa6";
 import { SlNotebook } from "react-icons/sl";
 import { FaSearch } from "react-icons/fa";
-import { Eye, EyeOff } from "lucide-react";
+import { Eye } from "lucide-react";  //, EyeOff
 
 export default function Register(){
     return(<>
