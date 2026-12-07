@@ -10,7 +10,7 @@ export default function Dashboard(){
                 <p className="text-sm font-bold text-gray-400">Here is what happing with your notes today</p>
             </div>
             
-            <div className="bg-blue-400 min-w-full flex flex-row justify-between items-center px-4 mt-5 rounded-lg ">
+            <div className="bg-blue-400 min-w-full flex flex-row justify-between items-center px-4 mt-5 rounded-lg py-7 ">
                 <div className="px-3 py-3">
                     <h2 className="text-white font-bold text-2xl">What are you thinking about?</h2>
                     <p className="text-[14px] font-bold text-black">Capture an idea before it slips away.</p>
@@ -24,38 +24,39 @@ export default function Dashboard(){
                 </div>
             </div>
 
-            <div className="">
-                <div className="">
-                    <h3 className="">Total notes</h3>
-                    <h1 className="">128</h1>
-                    <h3 className="">+12 this month</h3>
+            <div className="min-w-full my-4 flex flex-row gap-1justify-between">
+                <div className="flex flex-col justify-center items-start border border-gray-200 rounded-sm w-[200px] px-4 py-5 shadow">
+                    <h3 className="text-sm text-gray-400">Total notes</h3>
+                    <h1 className="text-xl font-bold my-3">128</h1>
+                    <h3 className="text-sm text-blue-500">+12 this month</h3>
                 </div>
 
-                 <div className="">
-                    <h3 className="">Total notes</h3>
-                    <h1 className="">128</h1>
-                    <h3 className="">+12 this month</h3>
+               <div className="flex flex-col justify-center items-start border border-gray-200 rounded-sm w-[200px] px-4 py-5 shadow">
+                    <h3 className="text-sm text-gray-400">Total notes</h3>
+                    <h1 className="text-xl font-bold my-3">128</h1>
+                    <h3 className="text-sm text-blue-500">+12 this month</h3>
                 </div>
 
-                 <div className="">
-                    <h3 className="">Total notes</h3>
-                    <h1 className="">128</h1>
-                    <h3 className="">+12 this month</h3>
+                <div className="flex flex-col justify-center items-start border border-gray-200 rounded-sm w-[200px] px-4 py-5 shadow">
+                    <h3 className="text-sm text-gray-400">Total notes</h3>
+                    <h1 className="text-xl font-bold my-3">128</h1>
+                    <h3 className="text-sm text-blue-500">+12 this month</h3>
                 </div>
 
-                 <div className="">
-                    <h3 className="">Total notes</h3>
-                    <h1 className="">128</h1>
-                    <h3 className="">+12 this month</h3>
+                <div className="flex flex-col justify-center items-start border border-gray-200 rounded-sm w-[200px] px-4 py-5 shadow">
+                    <h3 className="text-sm text-gray-400">Total notes</h3>
+                    <h1 className="text-xl font-bold my-3">128</h1>
+                    <h3 className="text-sm text-blue-500">+12 this month</h3>
                 </div>
             </div>
 
 
-            <div className="">
-                <div className="">
+            <div className="min-w-full grid grid-cols-2 h-auto gap-3">
+
+                <div className="border border-gray-200 rounded-lg ">
                     <div className="">
                         <p className="">Recent notes</p>
-                        <p className="">View all</p>
+                        <a href="/login" className="text-blue-400">View all</a>
                     </div>
 
                     <div className="">
@@ -76,8 +77,12 @@ export default function Dashboard(){
                         <div className="">...</div>
                     </div>
 
-                </div>
-                <div className="">
+                </div>         
+
+
+
+
+                <div className="border border-gray-200 ">
                     <span className="">logo</span>
                     <h2 className="">AI Insights</h2>
 
