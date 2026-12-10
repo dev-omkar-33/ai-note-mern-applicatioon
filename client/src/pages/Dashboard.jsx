@@ -53,28 +53,34 @@ export default function Dashboard(){
 
             <div className="min-w-full grid grid-cols-2 h-auto gap-3">
 
-                <div className="border border-gray-200 rounded-lg ">
-                    <div className="">
-                        <p className="">Recent notes</p>
-                        <a href="/login" className="text-blue-400">View all</a>
+                <div className="border border-gray-200 rounded-lg">
+                    <div className="border-b  rounded-sm border-gray-300 h-auto py-6 flex justify-between px-4">
+                        <p className="font-bold text-md">Recent notes</p>
+                        <a href="/login" className="text-blue-600 text-sm ">View all</a>
                     </div>
 
-                    <div className="">
-                        <h3 className="">Q3 Product Stratey</h3>
-                        <p className="">work . 2 hours ago</p>
-                        <div className="">...</div>
+                    <div className="border-b  rounded-sm border-gray-300 h-auto py-6 flex justify-between px-3">
+                        <div className="flex flex-col">
+                        <h3 className="text-sm">Q3 Product Strategy</h3>
+                        <p className="text-sm text-gray-600 font-light">work . 2 hours ago</p>
+                        </div>
+                        <div className="text-2xl">...</div>
                     </div>
 
-                     <div className="">
-                        <h3 className="">Q3 Product Stratey</h3>
-                        <p className="">work . 2 hours ago</p>
-                        <div className="">...</div>
+                    <div className="border-b  rounded-sm border-gray-300 h-auto py-6 flex justify-between px-3">
+                        <div className="flex flex-col">
+                        <h3 className="text-sm">Q3 Product Strategy</h3>
+                        <p className="text-sm text-gray-600 font-light">work . 2 hours ago</p>
+                        </div>
+                        <div className="text-2xl">...</div>
                     </div>
 
-                     <div className="">
-                        <h3 className="">Q3 Product Stratey</h3>
-                        <p className="">work . 2 hours ago</p>
-                        <div className="">...</div>
+                     <div className="border-b  rounded-sm border-gray-300 h-auto py-6 flex justify-between px-3">
+                        <div className="flex flex-col">
+                        <h3 className="text-sm">Q3 Product Strategy</h3>
+                        <p className="text-sm text-gray-600 font-light">work . 2 hours ago</p>
+                        </div>
+                        <div className="text-2xl">...</div>
                     </div>
 
                 </div>         
